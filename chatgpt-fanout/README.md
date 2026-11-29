@@ -10,11 +10,13 @@ Por cada pregunta de la conversación:
 - **Fuentes citadas**: lo que aparece enlazado en la respuesta (componentes `Cite`, `Link` y fichas de negocio `Entity` con web)
 - **Fuentes consultadas**: resultados de búsqueda leídos pero no citados (`search_result_groups`)
 
+- **Lo que destaca la respuesta**: lo que ChatGPT marca como importante en su respuesta: encabezados (sección), negritas, entidades y celdas de tabla
+
 Las fuentes se agrupan por dominio. Se eliminan los parámetros `utm_` y las imágenes de `images.openai.com`.
 
 ## Funciones
 
-- **CSV**: descarga búsquedas y fuentes (separador `;`, listo para Excel en español)
+- **CSV**: descarga búsquedas, fuentes, términos destacados y la respuesta completa en texto limpio (separador `;`, listo para Excel en español)
 - **JSON**: copia el resultado al portapapeles
 - **Diagnóstico**: lista las peticiones capturadas y permite copiar el JSON crudo
 
