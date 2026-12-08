@@ -22,15 +22,17 @@ Las fuentes se agrupan por dominio. Se eliminan los parámetros `utm_` y las im�
 
 ## Uso
 
-1. Abre chatgpt.com y recarga la página
+1. Abre chatgpt.com **con la sesión iniciada** y recarga la página
 2. Haz clic en el bookmarklet **antes** de preguntar: se activa la captura en directo
 3. Haz la pregunta; el panel se rellena mientras ChatGPT responde
 
-Con sesión iniciada también lee conversaciones ya existentes (`/c/…`). Sin sesión (incógnito) solo funciona la captura en directo.
+Necesita la sesión iniciada en ChatGPT: sin sesión no funciona. Con ella también lee conversaciones ya existentes (`/c/…`).
 
 ## Nota
 
-Lee las respuestas de la propia web de ChatGPT (fetch, XHR y WebSocket), también sin sesión (`/unauth-mweb/`). Si OpenAI cambia el formato del JSON, puede necesitar ajustes.
+Lee las respuestas de la propia web de ChatGPT (fetch, XHR y WebSocket). Si OpenAI cambia el formato del JSON, puede necesitar ajustes.
+
+Como funciona con tu sesión, ChatGPT sabe quién pregunta: el fan-out que ves es el de tu cuenta (memoria, modelo, ubicación). Sirve para extraer subtemas, entidades y fuentes, no para medir ni monitorizar la visibilidad.
 
 ## Instalación
 
